@@ -184,6 +184,8 @@ def transform_sales(sales: pd.DataFrame) -> dict[str, pd.DataFrame]:
             ],
         ).rename(
             columns={
+                "currency_from_code": "from_currency_code",
+                "currency_to_code": "to_currency_code",
                 "currency_rate_date": "rate_date",
                 "currency_average_rate": "average_rate",
                 "currency_end_of_day_rate": "end_of_day_rate",
